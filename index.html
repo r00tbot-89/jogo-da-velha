@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jogo da Velha</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Jogo da Velha</h1>
+
+  <!-- Seletor de Modo -->
+  <div class="mode-selector">
+    <label for="game-mode">Modo:</label>
+    <select id="game-mode">
+      <option value="classic" selected>Tradicional</option>
+      <option value="infinite">Infinito (3 Peças)</option>
+      <option value="chaos">Modo Caos (Trapaças)</option>
+    </select>
+  </div>
+
+  <!-- Placar -->
+  <div class="score-board">
+    <div class="score-item x">X: <span id="score-x">0</span></div>
+    <div class="score-item">Empates: <span id="score-draw">0</span></div>
+    <div class="score-item o">O: <span id="score-o">0</span></div>
+  </div>
+
+  <div class="status" id="status">Vez do jogador: X</div>
+
+  <!-- Tabuleiro -->
+  <div class="board" id="board">
+    <div class="cell" data-index="0"></div>
+    <div class="cell" data-index="1"></div>
+    <div class="cell" data-index="2"></div>
+    <div class="cell" data-index="3"></div>
+    <div class="cell" data-index="4"></div>
+    <div class="cell" data-index="5"></div>
+    <div class="cell" data-index="6"></div>
+    <div class="cell" data-index="7"></div>
+    <div class="cell" data-index="8"></div>
+  </div>
+
+  <!-- Painel do Modo Caos -->
+  <div class="powerups-container" id="powerups-container">
+    <div class="powerup-title">Trapaças Disponíveis (1x uso):</div>
+    <div class="powerup-buttons">
+      <button class="btn-powerup" id="btn-bomb" title="Destrói uma peça do adversário">💣 Bomba</button>
+      <button class="btn-powerup" id="btn-lock" title="Bloqueia uma casa vazia por 1 turno">🔒 Bloqueio</button>
+      <button class="btn-powerup" id="btn-turn" title="Jogue duas vezes seguidas">⚡ Pular Turno</button>
+      <button class="btn-powerup" id="btn-convert" title="Ruba uma peça do adversário">🌀 Corrupção</button>
+    </div>
+  </div>
+
+  <button class="btn-reset" id="reset-btn">Reiniciar Partida</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
